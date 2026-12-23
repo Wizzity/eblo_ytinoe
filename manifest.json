@@ -1,0 +1,39 @@
+{
+  "manifest_version": 3,
+  "name": "EBLO YTINOE PRIME",
+  "version": "1.2",
+  "description": "ЕБЛО УТИНОЕ НА КАЖДОМ ПРЕВЬЮ ЮТУБА",
+  "author": "GEMINI ft. Wizzy, Tv_znaak",
+  "permissions": ["storage"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "128": "ico.png"
+    }
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "windify@rell10n.addon",
+      "strict_min_version": "140.0",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
+    }
+  },
+  "icons": {
+    "128": "ico.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://*.youtube.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_end"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["windy.png"],
+      "matches": ["*://*.youtube.com/*"]
+    }
+  ]
+}
